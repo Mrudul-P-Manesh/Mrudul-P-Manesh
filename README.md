@@ -61,7 +61,7 @@
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Mrudul-P-Manesh&theme=tokyonight" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=Mrudul-P-Manesh&theme=tokyonight" alt="GitHub Streak" />
 </p>
 
 ---
