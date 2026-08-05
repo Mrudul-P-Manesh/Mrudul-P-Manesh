@@ -10,10 +10,10 @@
 ## 👨‍💻 About Me
 
 - 🎓 B.Tech student in **Artificial Intelligence & Data Science**
-- 🤖 Passionate about **Artificial Intelligence, Machine Learning, Computer Vision, and Cybersecurity**
+- 🤖 Passionate about **Artificial Intelligence, Machine Learning, Computer Vision & Cybersecurity**
 - 🚀 Building real-world projects and contributing to **Open Source**
-- 🌱 Currently learning **React, Next.js, Flutter, and modern AI technologies**
-- 💡 Interested in **Full-Stack Development, AI Engineering, Cloud Computing, and DevOps**
+- 🌱 Currently learning **React, Next.js, and modern AI technologies**
+- 💡 Interested in **Full-Stack Development, AI Engineering, Cloud Computing & DevOps**
 - ⚡ Love solving real-world problems through software and automation
 - 🎯 Goal: Become a highly skilled **Software & AI Engineer**
 
@@ -30,7 +30,6 @@
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="40" height="40"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="React" width="40" height="40"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg" alt="Next.js" width="40" height="40"/>
-  <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="Flutter" width="40" height="40"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="40" height="40"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="Git" width="40" height="40"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" alt="GitHub" width="40" height="40"/>
@@ -45,7 +44,7 @@
 
 - 🤖 Artificial Intelligence & Machine Learning
 - 🌐 Full-Stack Web Development
-- 🔓 Cybersecurity
+- 🔐 Cybersecurity
 - 🚀 Open Source Contributions
 - 🏗️ Building impactful software projects
 
@@ -54,15 +53,15 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Mrudul-P-Manesh&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Mrudul-P-Manesh&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mrudul-P-Manesh&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mrudul-P-Manesh&layout=compact&theme=tokyonight" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Mrudul-P-Manesh&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=Mrudul-P-Manesh&theme=tokyonight" alt="GitHub Streak" />
 </p>
 
 ---
